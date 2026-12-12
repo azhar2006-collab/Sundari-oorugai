@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sundari Oorugai — Sun-Cured South Indian Pickles | Garlic, Lemon &amp; Citron</title>
+  <meta name="description" content="Shop authentic small-batch Sundari Oorugai pickles crafted in cold-pressed gingelly oil. Garlic Pickle (150g), Lemon Pickle (150g), Citron Pickle (200g), and Heritage Trio Combos." />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="apple-touch-icon" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Sundari Oorugai Home">
+        <span class="brand__crest">
+          <img src="assets/images/logo.png" alt="Sundari Oorugai logo" width="54" height="54" />
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Sundari Oorugai</span>
+          <span class="brand__tagline">All Natural • Made With Love</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#shop">Shop Pickles</a>
+        <a class="nav-link" href="#combo">Trio Combo</a>
+        <a class="nav-link" href="#craft">Our Craft</a>
+        <a class="nav-link" href="#pairings">Pairings</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="open-search-btn" aria-label="Search pickles (Ctrl+K)" title="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="open-orders-btn" aria-label="View past orders" title="Order History">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6"/><path d="M9 16h4"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="open-wishlist-btn" aria-label="Saved favorites" title="Saved Pickles">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span class="badge-count" id="wishlist-count">0</span>
+        </button>
+        <button type="button" class="icon-btn icon-btn--cart" id="open-cart-btn" aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-label-hide-sm" id="header-cart-total">₹0</span>
+          <span class="badge-count" id="cart-count">0</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="open-mobile-menu-btn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Curved-Edge Hero Banner Showcase -->
+    <section class="hero-banner-band" aria-label="Sundari Oorugai Featured Pickles Banner">
+      <h1 class="sr-only">Sundari Oorugai — Sun-Cured South Indian Pickles</h1>
+      <div class="container">
+        <a href="#shop" class="hero-banner-card" aria-label="Explore Sundari Oorugai Lemon, Garlic and Citron Pickles">
+          <img
+            src="assets/images/hero-banner.jpg"
+            alt="Sundari Oorugai artisanal Lemon Pickle, Garlic Pickle, and Citron Pickle glass jars on a woven mat"
+            class="hero-banner-img"
+            width="1024"
+            height="341"
+          />
+        </a>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Quality commitments">
+      <div class="container trust-strip__grid">
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <div>
+            <h3>Cold-Pressed Gingelly Oil</h3>
+            <p>Wood-pressed sesame oil seals flavor naturally</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </div>
+          <div>
+            <h3>Sun-Cured in Clay Pots</h3>
+            <p>Traditional 14-day curing for mellow spice depth</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3>Zero Vinegar or Chemicals</h3>
+            <p>No citric acid, artificial color, or Class-II preservatives</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          </div>
+          <div>
+            <h3>Leak-Proof Glass Hex Jars</h3>
+            <p>Bubble-cushioned eco packaging delivered pan-India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Catalog Section -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Artisanal Pantry</span>
+            <h2 class="section-title">Shop Sundari Oorugai Pickles</h2>
+            <p class="section-subtitle">Select your jar size or twin-pack directly on any card, inspect ingredients, and add to your pantry box.</p>
+          </div>
+          <div id="catalog-count-label" style="font-size: 0.9rem; font-weight: 700; color: var(--text-secondary);">
+            Showing 3 products
+          </div>
+        </div>
+
+        <!-- Filter & Sort Bar -->
+        <div class="shop-controls" role="region" aria-label="Filter and sort products">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-pill is-active" data-category="all">All (3)</button>
+            <button type="button" class="filter-pill" data-category="garlic">Garlic</button>
+            <button type="button" class="filter-pill" data-category="citrus">Citrus Pickles</button>
+          </div>
+
+          <div class="shop-controls__right">
+            <label for="spice-filter" class="sr-only">Filter by spice level</label>
+            <select id="spice-filter" class="select-control">
+              <option value="all">All Spice Levels</option>
+              <option value="tangy">Tangy Medium</option>
+              <option value="medium-hot">Medium-Hot</option>
+              <option value="bold">Bold Spiced</option>
+            </select>
+
+            <label for="catalog-search" class="sr-only">Search catalog</label>
+            <input type="search" id="catalog-search" class="input-control" placeholder="Search garlic, citron, 200g..." />
+
+            <label for="catalog-sort" class="sr-only">Sort products</label>
+            <select id="catalog-sort" class="select-control">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="weight-desc">Weight: Highest First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Trio Combo & Comparison Matrix -->
+    <section class="section section--alt" id="combo">
+      <div class="container">
+        <div class="combo-banner">
+          <div>
+            <span class="eyebrow">Best Value Bundle</span>
+            <h2 class="section-title">The Sundari Heritage Trio (500 g)</h2>
+            <p class="section-subtitle" style="margin-bottom: 1rem;">
+              Experience all three signature recipes in one value bundle: <strong>Garlic Pickle (150 g)</strong>, <strong>Lemon Pickle (150 g)</strong>, and <strong>Citron Pickle (200 g)</strong>. Unlocks <strong>Free Shipping</strong> automatically!
+            </p>
+
+            <div class="combo-options" role="radiogroup" aria-label="Choose Trio Pack Edition">
+              <button type="button" class="combo-option is-active" data-combo-variant="0">
+                <div class="combo-option__title">Classic Trio Pack</div>
+                <div class="combo-option__sub">3 Hex Glass Jars (500 g Total)</div>
+                <div class="combo-option__price">₹495 <span class="price-mrp">₹560</span></div>
+              </button>
+              <button type="button" class="combo-option" data-combo-variant="1">
+                <div class="combo-option__title">Gift Box + Neem Spoon</div>
+                <div class="combo-option__sub">Keepsake Box + Dry Serving Spoon</div>
+                <div class="combo-option__price">₹545 <span class="price-mrp">₹610</span></div>
+              </button>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem;">
+              <button type="button" class="btn btn-primary btn-lg" id="combo-spotlight-add-btn">
+                Add Trio Pack to Cart — ₹495
+              </button>
+              <span class="price-save" style="font-size: 0.85rem; padding: 0.35rem 0.7rem;">Save ₹65 + Free Delivery</span>
+            </div>
+          </div>
+
+          <div class="combo-gallery" aria-label="Trio Pack contents">
+            <div class="combo-gallery__card">
+              <img src="assets/images/garlic-pickle.jpg" alt="Garlic Pickle 150 g" loading="lazy" />
+              <strong>Garlic Pickle</strong>
+              <span>150 g • Rich &amp; Fiery</span>
+            </div>
+            <div class="combo-gallery__card">
+              <img src="assets/images/lemon-pickle.jpg" alt="Lemon Pickle 150 g" loading="lazy" />
+              <strong>Lemon Pickle</strong>
+              <span>150 g • Bright &amp; Tangy</span>
+            </div>
+            <div class="combo-gallery__card">
+              <img src="assets/images/citron-pickle.jpg" alt="Citron Pickle 200 g" loading="lazy" />
+              <strong>Citron Pickle</strong>
+              <span>200 g • Spiced Citrus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Comparison Matrix -->
+        <p class="compare-scroll-hint">Swipe horizontally to compare all 3 jars →</p>
+        <div class="compare-wrap">
+          <table class="compare-table" aria-label="Compare Garlic, Lemon, and Citron pickles">
+            <thead>
+              <tr>
+                <th>Compare Our Jars</th>
+                <th>Garlic Pickle</th>
+                <th>Lemon Pickle</th>
+                <th>Citron Pickle (Narthangai)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Net Weight</th>
+                <td>150 g Hex Glass Jar</td>
+                <td>150 g Hex Glass Jar</td>
+                <td>200 g Hex Glass Jar</td>
+              </tr>
+              <tr>
+                <th>Taste &amp; Texture</th>
+                <td>Velvety whole garlic cloves, savory-hot oil</td>
+                <td>Zesty melt-in-mouth lemon wedges, bright tang</td>
+                <td>Aromatic firm citrus rind, deep roasted masala</td>
+              </tr>
+              <tr>
+                <th>Heat Level</th>
+                <td>Medium-Hot (3.5 / 5)</td>
+                <td>Tangy Medium (2.5 / 5)</td>
+                <td>Bold Spiced (4 / 5)</td>
+              </tr>
+              <tr>
+                <th>Hero Spices</th>
+                <td>Guntur chilli, roasted fenugreek, garlic</td>
+                <td>Turmeric, cracked mustard, sea salt</td>
+                <td>Coriander, asafoetida, fenugreek, mustard</td>
+              </tr>
+              <tr>
+                <th>Best Paired With</th>
+                <td>Steamed rice + ghee, dosa, idli, chapati</td>
+                <td>Curd rice, lemon rice, khichdi, travel tiffin</td>
+                <td>Thayir sadam, sambar rice, adai, pongal</td>
+              </tr>
+              <tr>
+                <th>Single Jar Price</th>
+                <td><strong>₹185</strong> <span class="price-mrp">₹220</span></td>
+                <td><strong>₹165</strong> <span class="price-mrp">₹195</span></td>
+                <td><strong>₹210</strong> <span class="price-mrp">₹249</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Craft & Interactive Ingredients Explorer -->
+    <section class="section" id="craft">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Grandmother's Kitchen Method</span>
+          <h2 class="section-title">Slow-Cured the Traditional Way</h2>
+          <p class="section-subtitle">No shortcuts, no synthetic acidifiers. Just patience, clean sun-drying, and stone-roasted spices.</p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card">
+            <div class="craft-card__num">01</div>
+            <h3>Farm-Fresh Harvest</h3>
+            <p>Plump hill garlic, thin-skinned yellow lemons, and fragrant green-gold citrons are sorted by hand and sun-dried to remove moisture.</p>
+          </article>
+          <article class="craft-card">
+            <div class="craft-card__num">02</div>
+            <h3>Rock Salt Curing</h3>
+            <p>Sliced fruits and peeled cloves rest in traditional ceramic jars (`jaadi`) with sea salt &amp; turmeric under warm South Indian sun.</p>
+          </article>
+          <article class="craft-card">
+            <div class="craft-card__num">03</div>
+            <h3>Stone-Roasted Masala</h3>
+            <p>Mustard, fenugreek, and sun-dried chillies are dry-roasted slowly and ground coarse before tempering in cold-pressed gingelly oil.</p>
+          </article>
+          <article class="craft-card">
+            <div class="craft-card__num">04</div>
+            <h3>Sterilized Hex Sealing</h3>
+            <p>Each batch is packed into sterilized hexagonal glass jars topped with protective sesame oil to keep aroma fresh for 12 months.</p>
+          </article>
+        </div>
+
+        <!-- Interactive Ingredients & Nutrition Tabs -->
+        <div class="ingredients-panel" aria-label="Ingredients and Nutrition Explorer">
+          <div class="ingredient-tabs" id="ingredient-tabs" role="tablist">
+            <button type="button" class="filter-pill is-active" data-ingredient-id="garlic-pickle" role="tab" aria-selected="true">Garlic Pickle (150 g)</button>
+            <button type="button" class="filter-pill" data-ingredient-id="lemon-pickle" role="tab" aria-selected="false">Lemon Pickle (150 g)</button>
+            <button type="button" class="filter-pill" data-ingredient-id="citron-pickle" role="tab" aria-selected="false">Citron Pickle (200 g)</button>
+          </div>
+          <div class="ingredient-grid" id="ingredient-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meal Pairing Recommender -->
+    <section class="section section--dark" id="pairings">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" style="color: var(--gold-light);">Dining Inspiration</span>
+          <h2 class="section-title">What's on Your Plate Today?</h2>
+          <p class="section-subtitle">Pick a classic meal below to see which Sundari Oorugai jar pairs best with it.</p>
+        </div>
+
+        <div class="pairing-tabs" id="pairing-tabs" role="tablist">
+          <button type="button" class="filter-pill is-active" data-pairing="curd-rice" role="tab">Curd Rice</button>
+          <button type="button" class="filter-pill" data-pairing="idli-dosa" role="tab">Idli &amp; Dosa</button>
+          <button type="button" class="filter-pill" data-pairing="ghee-rice" role="tab">Steamed Rice &amp; Ghee</button>
+          <button type="button" class="filter-pill" data-pairing="paratha" role="tab">Paratha &amp; Khichdi</button>
+        </div>
+
+        <div class="pairing-card" id="pairing-display"></div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Verified Kitchen Stories</span>
+            <h2 class="section-title">Loved by Pickle Connoisseurs</h2>
+            <p class="section-subtitle">Real reviews from families across Chennai, Bengaluru, Mumbai, and Delhi.</p>
+          </div>
+          <div class="filter-pills" id="review-filter-pills">
+            <button type="button" class="filter-pill is-active" data-review-filter="all">All Jars</button>
+            <button type="button" class="filter-pill" data-review-filter="Garlic Pickle">Garlic</button>
+            <button type="button" class="filter-pill" data-review-filter="Lemon Pickle">Lemon</button>
+            <button type="button" class="filter-pill" data-review-filter="Citron Pickle">Citron</button>
+          </div>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-grid" id="reviews-grid"></div>
+
+          <aside class="review-form-card">
+            <h3 style="font-size: 1.3rem; margin-bottom: 0.35rem;">Share Your Tasting Note</h3>
+            <p style="font-size: 0.84rem; color: var(--text-secondary); margin-bottom: 1rem;">
+              Tried a jar of Sundari Oorugai? Add your review directly below.
+            </p>
+            <form id="review-form" class="form-grid" novalidate>
+              <div>
+                <label class="form-label" for="review-name">Your Name</label>
+                <input type="text" id="review-name" class="input-control input-control--rect" placeholder="e.g., Meenakshi R." required />
+              </div>
+              <div class="form-row-2">
+                <div>
+                  <label class="form-label" for="review-jar">Pickle Purchased</label>
+                  <select id="review-jar" class="select-control select-control--rect">
+                    <option value="Garlic Pickle">Garlic Pickle</option>
+                    <option value="Lemon Pickle">Lemon Pickle</option>
+                    <option value="Citron Pickle">Citron Pickle</option>
+                    <option value="Heritage Trio Combo">Heritage Trio Combo</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label" for="review-rating">Rating</label>
+                  <select id="review-rating" class="select-control select-control--rect">
+                    <option value="5">5 ★ — Outstanding</option>
+                    <option value="4">4 ★ — Very Good</option>
+                    <option value="3">3 ★ — Good</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="form-label" for="review-text">Your Review</label>
+                <textarea id="review-text" rows="3" class="input-control input-control--rect" placeholder="How did you pair it? What stood out?" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Post Review</button>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Contact / Bulk Gifting -->
+    <section class="section section--alt" id="contact">
+      <div class="container faq-contact-grid">
+        <div>
+          <span class="eyebrow">Helpful Answers</span>
+          <h2 class="section-title" style="margin-bottom: 1.25rem;">Frequently Asked Questions</h2>
+          <div class="faq-list" id="faq-list">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>How long do Sundari Oorugai pickles stay fresh?</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-body">
+                Unopened jars keep fresh for up to 12 months in a cool, dry pantry. After opening, simply ensure a thin layer of cold-pressed gingelly oil rests on top and always use a clean, dry spoon. Refrigeration is optional.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Do you add vinegar or chemical preservatives?</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-body">
+                Never. Our Garlic, Lemon, and Citron pickles rely purely on traditional sun-curing, sea salt, natural lemon/citron acidity, and cold-pressed sesame oil for preservation.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How are the glass jars packed for shipping?</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-body">
+                Each hexagonal glass jar is induction-sealed against oil seepage, wrapped in honeycomb kraft cushioning, and shipped in double-walled cartons across India within 24 hours of dispatch.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Can I order customized hampers for weddings or festivals?</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-body">
+                Yes! We prepare custom-ribboned Trio Gift Boxes for weddings, housewarmings, and corporate Diwali hampers starting from 15 boxes. Use the inquiry form beside this FAQ for bulk pricing.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <span class="eyebrow">Direct Kitchen Desk</span>
+          <h2 style="font-size: 1.7rem; margin-bottom: 0.4rem;">Bulk Orders &amp; Customer Care</h2>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Need festive hampers, store stockist rates, or shipping help? Drop a quick note below.
+          </p>
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="form-row-2">
+              <div>
+                <label class="form-label" for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" class="input-control input-control--rect" placeholder="Your name" required />
+              </div>
+              <div>
+                <label class="form-label" for="contact-phone">Phone / WhatsApp</label>
+                <input type="tel" id="contact-phone" class="input-control input-control--rect" placeholder="10-digit mobile number" required />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="form-label" for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="input-control input-control--rect" placeholder="you@example.com" required />
+              </div>
+              <div>
+                <label class="form-label" for="contact-topic">Inquiry Type</label>
+                <select id="contact-topic" class="select-control select-control--rect">
+                  <option value="Customer Support">Order / Product Query</option>
+                  <option value="Wedding & Festive Gifting">Wedding / Festive Gift Boxes</option>
+                  <option value="Wholesale / Retail Stockist">Wholesale / Retail Stockist</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea id="contact-message" rows="3" class="input-control input-control--rect" placeholder="Tell us jar quantities, event date, or question..." required></textarea>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <button type="submit" class="btn btn-primary">Send Inquiry</button>
+              <button type="button" class="btn btn-whatsapp" id="contact-whatsapp-btn">Message on WhatsApp</button>
+            </div>
+            <div id="contact-status" role="status" aria-live="polite" style="font-size: 0.85rem;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.9rem;">
+            <span class="brand__crest">
+              <img src="assets/images/logo.png" alt="Sundari Oorugai logo" width="54" height="54" loading="lazy" />
+            </span>
+            <div>
+              <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #FAF6EE;">Sundari Oorugai</div>
+              <div style="font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-light);">From My Kitchen To Yours</div>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: #CBBBA6; max-width: 34ch;">
+            Sun-cured South Indian pickles prepared in cold-pressed gingelly oil with handpicked garlic, country lemons, and heirloom citrons.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Shop Varieties</h3>
+          <ul class="footer-links">
+            <li><a href="#shop" data-footer-filter="garlic">Garlic Pickle (150 g)</a></li>
+            <li><a href="#shop" data-footer-filter="citrus">Lemon Pickle (150 g)</a></li>
+            <li><a href="#shop" data-footer-filter="citrus">Citron Pickle (200 g)</a></li>
+            <li><a href="#combo">Heritage Trio Combo (500 g)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#craft">Sun-Curing Process</a></li>
+            <li><a href="#craft">Ingredients &amp; Nutrition</a></li>
+            <li><a href="#pairings">Meal Pairing Guide</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kitchen &amp; Dispatch</h3>
+          <ul class="footer-links">
+            <li>14 Agraharam Street, Mylapore, Chennai 600004</li>
+            <li>Mon – Sat: 9:30 AM – 6:30 PM IST</li>
+            <li>hello@sundarioorugai.in</li>
+            <li>+91 98400 12345 (Orders &amp; WhatsApp)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Sundari Oorugai. Handcrafted Pure Vegetarian Pickles.</span>
+        <span>Promo Codes: <strong>OORUGAI10</strong> (10% OFF) • <strong>FIRSTJAR</strong> (₹40 OFF ₹300+)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlay Backdrop -->
+  <div class="overlay-backdrop" id="overlay-backdrop" aria-hidden="true"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="drawer drawer--left" id="mobile-nav-drawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer__header">
+      <div style="display: flex; align-items: center; gap: 0.65rem;">
+        <span class="brand__crest brand__crest--sm">
+          <img src="assets/images/logo.png" alt="Sundari Oorugai logo" width="40" height="40" />
+        </span>
+        <h2>Sundari Oorugai</h2>
+      </div>
+      <button type="button" class="close-btn" data-close-overlays aria-label="Close menu">&times;</button>
+    </div>
+    <div class="drawer__body">
+      <nav style="display: grid; gap: 0.4rem;">
+        <a class="nav-link" href="#shop" data-mobile-nav>Shop Pickles</a>
+        <a class="nav-link" href="#combo" data-mobile-nav>Heritage Trio Combo</a>
+        <a class="nav-link" href="#craft" data-mobile-nav>Our Sun-Cured Craft</a>
+        <a class="nav-link" href="#pairings" data-mobile-nav>Meal Pairings</a>
+        <a class="nav-link" href="#reviews" data-mobile-nav>Customer Reviews</a>
+        <a class="nav-link" href="#contact" data-mobile-nav>Bulk Orders &amp; FAQ</a>
+      </nav>
+      <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); display: grid; gap: 0.6rem;">
+        <button type="button" class="btn btn-outline btn-sm" id="mobile-open-orders-btn">View Order History</button>
+        <button type="button" class="btn btn-outline btn-sm" id="mobile-open-wishlist-btn">Saved Favorites</button>
+        <button type="button" class="btn btn-primary btn-sm" id="mobile-open-cart-btn">Open Pantry Bag</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="drawer__header">
+      <h2 id="cart-drawer-title">Your Pantry Bag (<span id="drawer-cart-count">0</span>)</h2>
+      <button type="button" class="close-btn" data-close-overlays aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="drawer__body">
+      <div class="shipping-progress" id="shipping-progress-box">
+        <div id="shipping-progress-text">Add <strong>₹450</strong> to unlock FREE pan-India shipping</div>
+        <div class="shipping-progress__bar">
+          <div class="shipping-progress__fill" id="shipping-progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div id="cart-items-container"></div>
+      <div id="cart-upsell-container"></div>
+    </div>
+
+    <div class="drawer__footer" id="cart-drawer-footer">
+      <form class="coupon-row" id="coupon-form">
+        <label for="coupon-input" class="sr-only">Promo code</label>
+        <input type="text" id="coupon-input" class="input-control" style="flex: 1; border-radius: var(--radius-sm);" placeholder="Code: OORUGAI10 or FIRSTJAR" />
+        <button type="submit" class="btn btn-outline btn-sm" style="border-radius: var(--radius-sm);">Apply</button>
+      </form>
+      <div id="applied-coupon-badge" style="font-size: 0.8rem; margin-bottom: 0.65rem;"></div>
+
+      <div class="cart-summary-lines">
+        <div class="cart-summary-line">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="cart-summary-line" id="cart-discount-row" style="display: none; color: var(--leaf); font-weight: 600;">
+          <span>Promo Discount</span>
+          <span id="cart-discount">-₹0</span>
+        </div>
+        <div class="cart-summary-line">
+          <span>Shipping</span>
+          <span id="cart-shipping">₹49</span>
+        </div>
+        <div class="cart-summary-line cart-summary-line--total">
+          <span>Estimated Total</span>
+          <span id="cart-grand-total">₹0</span>
+        </div>
+      </div>
+
+      <div style="display: grid; gap: 0.55rem;">
+        <button type="button" class="btn btn-primary" id="proceed-checkout-btn" style="width: 100%;">
+          Proceed to Checkout
+        </button>
+        <button type="button" class="btn btn-whatsapp" id="cart-whatsapp-btn" style="width: 100%;">
+          Order via WhatsApp Summary
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" aria-hidden="true">
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 id="qv-title" style="font-size: 1.3rem;">Product Details</h2>
+        <button type="button" class="close-btn" data-close-overlays aria-label="Close product view">&times;</button>
+      </div>
+      <div class="modal__body" id="quickview-body"></div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" aria-hidden="true">
+    <div class="modal__dialog modal__dialog--narrow">
+      <div class="modal__header">
+        <h2 id="search-modal-title" style="font-size: 1.25rem;">Search Pickles &amp; Ingredients</h2>
+        <button type="button" class="close-btn" data-close-overlays aria-label="Close search">&times;</button>
+      </div>
+      <div class="modal__body">
+        <input type="search" id="modal-search-input" class="input-control input-control--rect" placeholder="Type garlic, lemon, citron, curd rice, 200g..." autofocus />
+        <div id="modal-search-results" style="display: grid; gap: 0.75rem; margin-top: 1rem;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Modal -->
+  <div class="modal" id="wishlist-modal" role="dialog" aria-modal="true" aria-labelledby="wishlist-modal-title" aria-hidden="true">
+    <div class="modal__dialog modal__dialog--narrow">
+      <div class="modal__header">
+        <h2 id="wishlist-modal-title" style="font-size: 1.25rem;">Saved Favorite Pickles</h2>
+        <button type="button" class="close-btn" data-close-overlays aria-label="Close favorites">&times;</button>
+      </div>
+      <div class="modal__body" id="wishlist-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Order History Modal -->
+  <div class="modal" id="orders-modal" role="dialog" aria-modal="true" aria-labelledby="orders-modal-title" aria-hidden="true">
+    <div class="modal__dialog modal__dialog--narrow">
+      <div class="modal__header">
+        <h2 id="orders-modal-title" style="font-size: 1.25rem;">Your Recent Orders</h2>
+        <button type="button" class="close-btn" data-close-overlays aria-label="Close order history">&times;</button>
+      </div>
+      <div class="modal__body" id="orders-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Modal -->
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title" aria-hidden="true">
+    <div class="modal__dialog">
+      <div class="modal__header no-print">
+        <h2 id="checkout-modal-title" style="font-size: 1.3rem;">Sundari Oorugai Checkout</h2>
+        <button type="button" class="close-btn" data-close-overlays aria-label="Close checkout">&times;</button>
+      </div>
+      <div class="modal__body" id="checkout-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Order Summary Modal -->
+  <div class="modal" id="whatsapp-modal" role="dialog" aria-modal="true" aria-labelledby="whatsapp-modal-title" aria-hidden="true">
+    <div class="modal__dialog modal__dialog--narrow">
+      <div class="modal__header">
+        <h2 id="whatsapp-modal-title" style="font-size: 1.25rem;">WhatsApp Order Summary</h2>
+        <button type="button" class="close-btn" data-close-overlays aria-label="Close WhatsApp preview">&times;</button>
+      </div>
+      <div class="modal__body" id="whatsapp-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Live Region -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="js/products.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
